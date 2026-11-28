@@ -5,13 +5,13 @@
 class Starpoint < Formula
   desc "Declarative orchestration over the package managers on your machine."
   homepage "https://github.com/hxmbl/starpoint"
-  version "1.0.0"
+  version "1.0.01"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hxmbl/starpoint/releases/download/v1.0.0/starpoint_1.0.0_Darwin_x86_64.tar.gz"
-      sha256 "86d9164d9a82be35e36627f476d67ec6dd17261a5c83ba882cb926553f78c16b"
+      url "https://github.com/hxmbl/starpoint/releases/download/v1.0.01/starpoint_1.0.01_Darwin_x86_64.tar.gz"
+      sha256 "c3cc3ec5b90d793e77d9098abfb63695cb9cd1744882d6326e911cb7f9225261"
 
       define_method(:install) do
         bin.install "str"
@@ -21,8 +21,8 @@ class Starpoint < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hxmbl/starpoint/releases/download/v1.0.0/starpoint_1.0.0_Darwin_arm64.tar.gz"
-      sha256 "38ff237f4342c1231c868630129bb4dabd157603354d1bddc1a2f2fceea6a367"
+      url "https://github.com/hxmbl/starpoint/releases/download/v1.0.01/starpoint_1.0.01_Darwin_arm64.tar.gz"
+      sha256 "422873a7a719c7851b690a833ce5e2dd92a0654a44d81023ceda8a0e4334b8f5"
 
       define_method(:install) do
         bin.install "str"
@@ -35,8 +35,8 @@ class Starpoint < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hxmbl/starpoint/releases/download/v1.0.0/starpoint_1.0.0_Linux_x86_64.tar.gz"
-      sha256 "5d82dcfe3b198ade309a7618813fb683cecc005ba21ea6f70508045c7ae7d48e"
+      url "https://github.com/hxmbl/starpoint/releases/download/v1.0.01/starpoint_1.0.01_Linux_x86_64.tar.gz"
+      sha256 "65abcc472755465ddf4ba00afa249d31f33901d3960bf4d72282faf9f56e30d0"
       define_method(:install) do
         bin.install "str"
         bash_completion.install "completions/str.bash" => "str"
@@ -45,8 +45,8 @@ class Starpoint < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hxmbl/starpoint/releases/download/v1.0.0/starpoint_1.0.0_Linux_arm64.tar.gz"
-      sha256 "5bec14b36b0b079a3024eb3c90baca5e9fab3b048a042ddb03e61db74b91d447"
+      url "https://github.com/hxmbl/starpoint/releases/download/v1.0.01/starpoint_1.0.01_Linux_arm64.tar.gz"
+      sha256 "7a27a1182ea8e5709e0d9e82924de239ef3ba94bf795aa21799d53aa9c39eb90"
       define_method(:install) do
         bin.install "str"
         bash_completion.install "completions/str.bash" => "str"
