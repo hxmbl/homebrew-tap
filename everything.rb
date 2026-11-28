@@ -5,21 +5,21 @@
 class Everything < Formula
   desc "Dump your entire project into a single file. Mostly for feeding code to LLMs."
   homepage "https://github.com/Hxmbl/everything"
-  version "1.10.2"
+  version "1.10.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hxmbl/everything/releases/download/v1.10.2/everything_1.10.2_Darwin_x86_64.tar.gz"
-      sha256 "de9c938c6683818c340b5dc3195264d059444ccd8732da2cae2c2ec8ea95c17c"
+      url "https://github.com/hxmbl/everything/releases/download/v1.10.3/everything_1.10.3_Darwin_x86_64.tar.gz"
+      sha256 "501cc2194cda3475ef10061fb7800b4eb34b0ac68e09ba0b15eff5ab8c9bf97f"
 
       define_method(:install) do
         bin.install "everything"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hxmbl/everything/releases/download/v1.10.2/everything_1.10.2_Darwin_arm64.tar.gz"
-      sha256 "ff831059f3f9ac438b5e71f4bf1328a776e41d01d59e1e961e99911cf4326ee2"
+      url "https://github.com/hxmbl/everything/releases/download/v1.10.3/everything_1.10.3_Darwin_arm64.tar.gz"
+      sha256 "e3967e3d663382cca6be06646c04a1b377df4f57443ca207805924f98fa6db0c"
 
       define_method(:install) do
         bin.install "everything"
@@ -29,15 +29,15 @@ class Everything < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hxmbl/everything/releases/download/v1.10.2/everything_1.10.2_Linux_x86_64.tar.gz"
-      sha256 "7359ae235357d898d54cc85dfd2c96864e639ad175bcfca1a5420e1083eb47dc"
+      url "https://github.com/hxmbl/everything/releases/download/v1.10.3/everything_1.10.3_Linux_x86_64.tar.gz"
+      sha256 "82d23bfd6c29139ed8fc6644b94fd70e543647434ad7e287b7bfc59fa934954b"
       define_method(:install) do
         bin.install "everything"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hxmbl/everything/releases/download/v1.10.2/everything_1.10.2_Linux_arm64.tar.gz"
-      sha256 "9ecbde39a118e550cb9f32b54452580e1c4fd9704204a4bb3cb64c6523509b5f"
+      url "https://github.com/hxmbl/everything/releases/download/v1.10.3/everything_1.10.3_Linux_arm64.tar.gz"
+      sha256 "ba70633680af9264a98f07de0f3b8c27c1fc578bd75cc3dec47f876ae0508726"
       define_method(:install) do
         bin.install "everything"
       end
