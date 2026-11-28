@@ -15,21 +15,21 @@ class Correlator < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/hxmbl/hx_netkit/releases/download/v2.1.0/correlator-v2.1.0-darwin-arm64.tar.gz"
-      sha256 "5025216cf5dcbd61d4b9d6fa79ff4f917f28808cede58b08af64bcabd040ac96"
+      url "https://github.com/hxmbl/hx_netkit/releases/download/v2.1.1/correlator-v2.1.1-darwin-arm64.tar.gz"
+      sha256 "6f84087fd890ac37506cf12805a64ec5971d4bb1b815bbb8d3affb23cd6fe40c"
     else
-      url "https://github.com/hxmbl/hx_netkit/releases/download/v2.1.0/correlator-v2.1.0-darwin-amd64.tar.gz"
-      sha256 "004acab68dbc64c6c73bd2c6f1026fe3a3e393b6aacf19f4c8b71c3b4f3276ca"
+      url "https://github.com/hxmbl/hx_netkit/releases/download/v2.1.1/correlator-v2.1.1-darwin-amd64.tar.gz"
+      sha256 "0367756ba341d31939e9b05ed37f3572f72bb93e0d64c4d001dc3d943ad56827"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hxmbl/hx_netkit/releases/download/v2.1.0/correlator-v2.1.0-linux-arm64.tar.gz"
-      sha256 "9471ae1b2f65933d3724ca8e02024ed2b3e7d34fd7bdac9cc6114138181292e4"
+      url "https://github.com/hxmbl/hx_netkit/releases/download/v2.1.1/correlator-v2.1.1-linux-arm64.tar.gz"
+      sha256 "1fc19fc3c4ac5bfab9201c2e314f8e3c4413a14b83061d1ecbcaf9a9ce0d7053"
     else
-      url "https://github.com/hxmbl/hx_netkit/releases/download/v2.1.0/correlator-v2.1.0-linux-amd64.tar.gz"
-      sha256 "30cc6ff390dd4e473c0223cbc0159031e89b3dd3046dc31c1790d19a4323acd5"
+      url "https://github.com/hxmbl/hx_netkit/releases/download/v2.1.1/correlator-v2.1.1-linux-amd64.tar.gz"
+      sha256 "0158cf53446be9d206fdf43104c513cd9d917457d271349fd88c3a804871822a"
     end
   end
 
