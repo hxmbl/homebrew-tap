@@ -5,21 +5,21 @@
 class Minesweep < Formula
   desc "Policy-driven secrets and sensitive data scanner with git history forensics"
   homepage "https://github.com/hxmbl/minesweep"
-  version "2.7.0"
+  version "2.7.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hxmbl/minesweep/releases/download/v2.7.0/minesweep_2.7.0_Darwin_x86_64.tar.gz"
-      sha256 "e7b469c5aa62bb1523f2ba8c21f87313a7e7be1062425b41be3e13299bad5c36"
+      url "https://github.com/hxmbl/minesweep/releases/download/v2.7.1/minesweep_2.7.1_Darwin_x86_64.tar.gz"
+      sha256 "02b69548f2515328910047c79d3a259c953668f9d84268f6929df0082048529f"
 
       def install
         bin.install "minesweep"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hxmbl/minesweep/releases/download/v2.7.0/minesweep_2.7.0_Darwin_arm64.tar.gz"
-      sha256 "49556bf632bf7558ed2f1fad51f48f661e6870d0487660eb16e5b0ade56ad834"
+      url "https://github.com/hxmbl/minesweep/releases/download/v2.7.1/minesweep_2.7.1_Darwin_arm64.tar.gz"
+      sha256 "ded9c85e76f435580452aa8c9b455902886e2838b8456baf250f85edd3792e2e"
 
       def install
         bin.install "minesweep"
@@ -30,8 +30,8 @@ class Minesweep < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/hxmbl/minesweep/releases/download/v2.7.0/minesweep_2.7.0_Linux_x86_64.tar.gz"
-        sha256 "8560616508a2bfdf602451371f7f56dcef74c66f3245f2a23b17e92724267c91"
+        url "https://github.com/hxmbl/minesweep/releases/download/v2.7.1/minesweep_2.7.1_Linux_x86_64.tar.gz"
+        sha256 "cd6c6b03fa53f2c70775a553787574e2f5f92be3cb76b67d95406ea6f2d76c81"
 
         def install
           bin.install "minesweep"
@@ -40,8 +40,8 @@ class Minesweep < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/hxmbl/minesweep/releases/download/v2.7.0/minesweep_2.7.0_Linux_arm64.tar.gz"
-        sha256 "a6698c8c31576a1c8b5762c52783cb2fef039814ed537df6af3249df22f649cd"
+        url "https://github.com/hxmbl/minesweep/releases/download/v2.7.1/minesweep_2.7.1_Linux_arm64.tar.gz"
+        sha256 "6e9894b4b4301175ae19a32706fa9bc8032416c6a767c96e62cdba2d7fd12909"
 
         def install
           bin.install "minesweep"
